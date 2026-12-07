@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 228" width="100%" role="img" aria-label="Ration Saathi">
+<style>
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .flow { stroke-dasharray: 4 4; animation: flow 1.2s linear infinite; }
+  .pulse { animation: pulse 1.8s ease-in-out infinite; }
+  .scan { animation: scan 2.6s ease-in-out infinite alternate; }
+  @keyframes flow { to { stroke-dashoffset: -16; } }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  @keyframes eq { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1.1); } }
+  @keyframes scan { from { transform: translateX(0); opacity: 0.85; } to { transform: translateX(248px); opacity: 0.25; } }
+</style>
+<rect x="1" y="1" width="286" height="226" rx="10" fill="#18181B" stroke="#27272A" stroke-width="1.3"/>
+<rect x="16" y="14" width="136" height="20" rx="4" fill="#2E1510"/>
+<text x="24" y="28" class="mono" font-size="9.5" font-weight="700" fill="#FF5A36">BITS APOGEE 2026</text>
+<text x="272" y="28" text-anchor="end" class="mono" font-size="10" fill="#71717A">OPEN -&gt;</text>
+
+
+  <rect x="22" y="62" width="6" height="10" rx="2" fill="#FF5A36" style="transform-box:fill-box;transform-origin:center;animation:eq 1s ease-in-out 0.00s infinite"/>
+  <rect x="33" y="56" width="6" height="22" rx="2" fill="#FF5A36" style="transform-box:fill-box;transform-origin:center;animation:eq 1s ease-in-out 0.12s infinite"/>
+  <rect x="44" y="60" width="6" height="14" rx="2" fill="#FF5A36" style="transform-box:fill-box;transform-origin:center;animation:eq 1s ease-in-out 0.24s infinite"/>
+  <rect x="55" y="53" width="6" height="28" rx="2" fill="#FF5A36" style="transform-box:fill-box;transform-origin:center;animation:eq 1s ease-in-out 0.36s infinite"/>
+  <rect x="66" y="58" width="6" height="18" rx="2" fill="#FF5A36" style="transform-box:fill-box;transform-origin:center;animation:eq 1s ease-in-out 0.48s infinite"/>
+  <rect x="77" y="54" width="6" height="26" rx="2" fill="#FF5A36" style="transform-box:fill-box;transform-origin:center;animation:eq 1s ease-in-out 0.60s infinite"/>
+  <rect x="88" y="61" width="6" height="12" rx="2" fill="#FF5A36" style="transform-box:fill-box;transform-origin:center;animation:eq 1s ease-in-out 0.72s infinite"/>
+  <rect x="99" y="55" width="6" height="24" rx="2" fill="#FF5A36" style="transform-box:fill-box;transform-origin:center;animation:eq 1s ease-in-out 0.84s infinite"/>
+  <rect x="110" y="59" width="6" height="16" rx="2" fill="#FF5A36" style="transform-box:fill-box;transform-origin:center;animation:eq 1s ease-in-out 0.96s infinite"/>
+  <rect x="132" y="54" width="138" height="26" rx="4" fill="#0A0A0C" stroke="#3F3F46"/>
+  <text x="201" y="71" text-anchor="middle" class="mono" font-size="10" fill="#FAFAFA">Multilingual IVR</text>
+
+<text x="18" y="112" class="sans" font-size="18.5" font-weight="800" fill="#FAFAFA">Ration Saathi</text>
+<text x="18" y="129" class="mono" font-size="10.5" fill="#FF5A36">voice pds platform</text>
+
+<text x="18" y="154" class="sans" font-size="12" fill="#A1A1AA">Voice-first multilingual IVR</text>
+<text x="18" y="171" class="sans" font-size="12" fill="#A1A1AA">for India's PDS with risk</text>
+<text x="18" y="188" class="sans" font-size="12" fill="#A1A1AA">scoring and live tracking.</text>
+
+<line x1="18" y1="201" x2="270" y2="201" stroke="#27272A"/>
+<text x="18" y="216" class="mono" font-size="10" fill="#71717A">FastAPI · React · Bhashini</text>
+</svg>

@@ -1,67 +1,85 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./header.svg">
-    <img alt="Kunaal Lala — AI, Web Tech, Enterprise Business Systems" src="./header.svg" width="100%">
-  </picture>
-
-  <p><em>Building practical software where applied AI, web tech, and enterprise business systems meet.</em></p>
+  <img src="./assets/hero.svg" width="100%" alt="Kunaal Lala - Systems, AI and Open Source" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=FFB000&center=true&vCenter=true&width=760&height=32&lines=CUDA-to-ROCm+compiler+tooling+%26+tree-sitter+AST+passes;Upstream+PRs+in+pgmoneta%2C+IntelOwl%2C+Jenkins%2C+pvlib+%26+VulnerableCode;Multi-agent+CVE+auditing+%26+enterprise+API+automation" alt="Typing status" />
 </div>
 
-## About
+<br>
 
-- **Education:** 3rd-year B.Sc. Computer Science (Data Science & ML) at **NIAT × BITS Pilani** (Hyderabad) · **McKinsey Forward ’26** learner.
-- **Experience:** Completed a 1-year internship at **OHO Solutions** (Kochi, Aug 2025 – Aug 2026), building **Zoho CRM, Zoho Books, Zoho Creator, and Deluge** workflow automations for a healthcare client to replace manual handoffs with integrated APIs and business logic.
-- **Certifications:** Udacity Future AWS AI Programmer · Meta Full Stack Developer · DeepLearning.AI AI Python for Beginners · IBM Getting Started with Git and GitHub.
-- **Looking for:** Data, business-systems, and applied-AI internships or entry-level roles.
+- **Education:** 3rd-year B.Sc. CS (Data Science & ML) at **NIAT x BITS Pilani** (Hyderabad) · **McKinsey Forward '26**
+- **Experience:** 1-year internship at **OHO Solutions** (Kochi, Aug 2025 to Aug 2026) building **Zoho CRM, Books, Creator & Deluge** API automations
+- **Looking for:** Data, systems, and applied-AI internships or entry-level engineering roles
 
-## Featured Projects
+<br>
 
-| Project | What it does | Stack | Links |
+<div align="center">
+  <img src="./assets/t_oss.svg" width="100%" alt="Open Source Contributions" />
+  <br><br>
+  <img src="./assets/oss-log.svg" width="100%" alt="git log --author=kunaalxoxo --upstream" />
+</div>
+
+<details>
+  <summary><strong>Inspect upstream pull request links</strong></summary>
+  <br>
+
+| Repository | Stack | Pull Requests | Status |
 | :--- | :--- | :--- | :--- |
-| **RocPort Labs** (`cuda-migrator`) | Automated CUDA-to-ROCm/HIP kernel migration engine using tree-sitter AST parsing, 65 deterministic rules, and compile-validated LLM fallback *(AMD Slingshot 2026)* | Python, tree-sitter, CUDA / ROCm HIP | [GitHub](https://github.com/kunaalxoxo/cuda-migrator) |
-| **Ration Saathi** | Voice-first, multilingual IVR platform for India's Public Distribution System (PDS) with grievance tracking and FPS risk scoring *(BITS APOGEE 2026 KRITI Social Impact Challenge)* | Python (FastAPI), React, Supabase, Twilio, Bhashini, Groq | [GitHub](https://github.com/kunaalxoxo/ration-saathi) · [Live](https://ration-saathi.vercel.app) |
-| **FixStack** | Autonomous multi-agent dependency security auditor that checks CVE exploitability in source context and opens semver-safe patch PRs | TypeScript, Node.js, Groq, OSV.dev, NVD, GitHub API | [GitHub](https://github.com/kunaalxoxo/fixstack-backend) · [Live](https://fixstack-backend.vercel.app) |
+| **[pgmoneta/pgmoneta](https://github.com/pgmoneta/pgmoneta)** | C / PostgreSQL | [`#1776`](https://github.com/pgmoneta/pgmoneta/pull/1776) Fix `partial_record` leak in `wal_summary.c` · [`#1850`](https://github.com/pgmoneta/pgmoneta/pull/1850) Azure storage engine · [`#1787`](https://github.com/pgmoneta/pgmoneta/pull/1787) Chunked HTTP framing | `1 Merged · 2 Open` |
+| **[intelowlproject/IntelOwl](https://github.com/intelowlproject/IntelOwl)** | Python / Django | [`#4227`](https://github.com/intelowlproject/IntelOwl/pull/4227) Fix `JobViewSet` N+1 queries · [`#4214`](https://github.com/intelowlproject/IntelOwl/pull/4214) Fix job aggregation 500 error | `2 Open` |
+| **[jenkinsci/jenkins](https://github.com/jenkinsci/jenkins)** | Java / CI-CD | [`#27911`](https://github.com/jenkinsci/jenkins/pull/27911) Replace misleading play icon in empty builds notice | `Merged` |
+| **[pvlib/pvlib-python](https://github.com/pvlib/pvlib-python)** | Python / SciPy | [`#2964`](https://github.com/pvlib/pvlib-python/pull/2964) Standardize units in `pvlib.temperature` docstrings | `Merged` |
+| **[aboutcode-org/vulnerablecode](https://github.com/aboutcode-org/vulnerablecode)** | Python / Security | [`#2537`](https://github.com/aboutcode-org/vulnerablecode/pull/2537) Combine Ruby unaffected version ranges | `Open` |
 
-## Tech Stack
+</details>
 
-**Daily drivers** — core tools I use comfortably in coursework and production workflows:
+<br>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![Zoho & Deluge](https://img.shields.io/badge/Zoho_%26_Deluge-C8202F?style=flat-square&logo=zoho&logoColor=white)
+<div align="center">
+  <img src="./assets/t_projects.svg" width="100%" alt="Shipped Projects" />
+</div>
 
-**Currently learning** — building with these across recent projects and actively deepening fluency:
+<table width="100%" cellspacing="0" cellpadding="6" border="0">
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/kunaalxoxo/cuda-migrator">
+        <img src="./assets/proj_rocport.svg" width="100%" alt="RocPort Labs (cuda-migrator)" />
+      </a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/kunaalxoxo/ration-saathi">
+        <img src="./assets/proj_rationsaathi.svg" width="100%" alt="Ration Saathi" />
+      </a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/kunaalxoxo/fixstack-backend">
+        <img src="./assets/proj_fixstack.svg" width="100%" alt="FixStack" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## GitHub Stats
-
-<!-- Note: The public github-readme-stats.vercel.app instance can occasionally hit rate limits. If these cards stop rendering, swap to a self-hosted Vercel deployment or a GitHub Actions-generated stats SVG committed via workflow. -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kunaalxoxo&show_icons=true&hide_border=true&theme=transparent&count_private=true" alt="Kunaal's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunaalxoxo&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" height="165" />
+  <sub>Live demos: <a href="https://ration-saathi.vercel.app">Ration Saathi</a> · <a href="https://fixstack-backend.vercel.app">FixStack</a></sub>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kunaalxoxo&hide_border=true&theme=transparent" alt="GitHub Streak Stats" />
-</p>
+<br>
 
-## Connect
+<div align="center">
+  <img src="./assets/t_stack.svg" width="100%" alt="Toolchain" />
+  <br><br>
+  <img src="./assets/stack.svg" width="100%" alt="Daily Drivers, Building With, Systems and OSS" />
+</div>
 
-<p>
-  <a href="https://www.linkedin.com/in/kunaal-lala">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" />
-  </a>
-  <a href="mailto:kunaal.lala@outlook.com">
-    <img src="https://img.shields.io/badge/Email-kunaal.lala%40outlook.com-1F6FEB?style=flat-square" alt="Email" />
-  </a>
-</p>
+<br>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=kunaalxoxo&background=111113&border=27272A&stroke=27272A&ring=FFB000&fire=4ADE80&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=FFB000&sideLabels=A1A1AA&dates=71717A&border_radius=10" width="56%" alt="GitHub Streak" />
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://github.com/kunaalxoxo"><img src="https://img.shields.io/badge/GitHub-kunaalxoxo-18181B?style=flat-square&logo=github&logoColor=FFB000" height="26" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/kunaal-lala"><img src="https://img.shields.io/badge/LinkedIn-kunaal--lala-18181B?style=flat-square&logo=linkedin&logoColor=4ADE80" height="26" alt="LinkedIn" /></a>
+  <a href="mailto:kunaal.lala@outlook.com"><img src="https://img.shields.io/badge/Email-kunaal.lala%40outlook.com-18181B?style=flat-square&logo=gmail&logoColor=FF5A36" height="26" alt="Email" /></a>
+</div>
