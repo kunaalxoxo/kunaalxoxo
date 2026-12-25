@@ -13,7 +13,8 @@ Systems, AI, and open-source software engineer.
 2. [jenkinsci](https://github.com/jenkinsci/jenkins)
 3. [pvlib](https://github.com/pvlib/pvlib-python)
 4. [darnitdevorg](https://github.com/darnitdevorg/darnit)
-5. [ossf](https://github.com/ossf/oss-crs)
+5. [OpenPrinting](https://github.com/OpenPrinting/cups)
+6. [ossf](https://github.com/ossf/oss-crs)
 <!-- OSS:END -->
 
 ## Projects
