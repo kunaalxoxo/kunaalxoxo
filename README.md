@@ -9,23 +9,11 @@ Systems, AI, and open-source software engineer.
 ## Open Source
 
 <!-- OSS:START -->
-*10 merged · 4 open across 5 upstream repositories · synced 2026-12-25*
-
-| Repository | Pull Requests | Status |
-| :--- | :--- | :--- |
-| [pgmoneta/pgmoneta](https://github.com/pgmoneta/pgmoneta) | [`#1980`](https://github.com/pgmoneta/pgmoneta/pull/1980), [`#1978`](https://github.com/pgmoneta/pgmoneta/pull/1978), [`#1953`](https://github.com/pgmoneta/pgmoneta/pull/1953), [`#1951`](https://github.com/pgmoneta/pgmoneta/pull/1951), [`#1868`](https://github.com/pgmoneta/pgmoneta/pull/1868), [`#1850`](https://github.com/pgmoneta/pgmoneta/pull/1850), [`#1787`](https://github.com/pgmoneta/pgmoneta/pull/1787), [`#1776`](https://github.com/pgmoneta/pgmoneta/pull/1776), [`#2076`](https://github.com/pgmoneta/pgmoneta/pull/2076), [`#1903`](https://github.com/pgmoneta/pgmoneta/pull/1903) | 8 merged · 2 open |
-| [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | [`#27911`](https://github.com/jenkinsci/jenkins/pull/27911) | 1 merged |
-| [pvlib/pvlib-python](https://github.com/pvlib/pvlib-python) | [`#2964`](https://github.com/pvlib/pvlib-python/pull/2964) | 1 merged |
-| [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) | [`#1249`](https://github.com/darnitdevorg/darnit/pull/1249) | 1 open |
-| [ossf/oss-crs](https://github.com/ossf/oss-crs) | [`#732`](https://github.com/ossf/oss-crs/pull/732) | 1 open |
-
-**Recent activity**
-
-- `2026-12-25` · `open` · [`pgmoneta/pgmoneta#2076`](https://github.com/pgmoneta/pgmoneta/pull/2076): Add end-to-end pgmoneta-muse integration tests
-- `2026-12-25` · `open` · [`pgmoneta/pgmoneta#1903`](https://github.com/pgmoneta/pgmoneta/pull/1903): Add remote backup staging for restore, archive, verify, and rollup
-- `2026-12-25` · `open` · [`darnitdevorg/darnit#1249`](https://github.com/darnitdevorg/darnit/pull/1249): fix(config): allow framework paths on another Windows drive or UNC share
-- `2026-12-23` · `merged` · [`pgmoneta/pgmoneta#1978`](https://github.com/pgmoneta/pgmoneta/pull/1978): Guard NULL workers and enqueue errors in verify_execute
-- `2026-12-19` · `open` · [`ossf/oss-crs#732`](https://github.com/ossf/oss-crs/pull/732): fix(libCRS): flush pending register-submit-dir queue on SIGTERM and shutdown
+1. [pgmoneta](https://github.com/pgmoneta/pgmoneta)
+2. [jenkinsci](https://github.com/jenkinsci/jenkins)
+3. [pvlib](https://github.com/pvlib/pvlib-python)
+4. [darnitdevorg](https://github.com/darnitdevorg/darnit)
+5. [ossf](https://github.com/ossf/oss-crs)
 <!-- OSS:END -->
 
 ## Projects
