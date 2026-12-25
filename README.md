@@ -1,85 +1,38 @@
-<div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Kunaal Lala - Systems, AI and Open Source" />
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=900&color=FFB000&center=true&vCenter=true&width=760&height=32&lines=CUDA-to-ROCm+compiler+tooling+%26+tree-sitter+AST+passes;Upstream+PRs+in+pgmoneta%2C+IntelOwl%2C+Jenkins%2C+pvlib+%26+VulnerableCode;Multi-agent+CVE+auditing+%26+enterprise+API+automation" alt="Typing status" />
-</div>
+# Kunaal Lala
 
-<br>
+Systems, AI, and open-source software engineer.
 
-- **Education:** 3rd-year B.Sc. CS (Data Science & ML) at **NIAT x BITS Pilani** (Hyderabad) · **McKinsey Forward '26**
-- **Experience:** 1-year internship at **OHO Solutions** (Kochi, Aug 2025 to Aug 2026) building **Zoho CRM, Books, Creator & Deluge** API automations
+- **Education:** 3rd-year B.Sc. CS (Data Science & ML), **NIAT x BITS Pilani** (Hyderabad) · McKinsey Forward '26
+- **Experience:** Intern at **OHO Solutions** (Kochi, Aug 2025 to Aug 2026), building **Zoho CRM, Books, Creator, and Deluge** API automations
 - **Looking for:** Data, systems, and applied-AI internships or entry-level engineering roles
 
-<br>
+## Open Source
 
-<div align="center">
-  <img src="./assets/t_oss.svg" width="100%" alt="Open Source Contributions" />
-  <br><br>
-  <img src="./assets/oss-log.svg" width="100%" alt="git log --author=kunaalxoxo --upstream" />
-</div>
-
-<details>
-  <summary><strong>Inspect upstream pull request links</strong></summary>
-  <br>
+![Upstream PR Timeline](./assets/oss-timeline.svg)
 
 | Repository | Stack | Pull Requests | Status |
 | :--- | :--- | :--- | :--- |
-| **[pgmoneta/pgmoneta](https://github.com/pgmoneta/pgmoneta)** | C / PostgreSQL | [`#1776`](https://github.com/pgmoneta/pgmoneta/pull/1776) Fix `partial_record` leak in `wal_summary.c` · [`#1850`](https://github.com/pgmoneta/pgmoneta/pull/1850) Azure storage engine · [`#1787`](https://github.com/pgmoneta/pgmoneta/pull/1787) Chunked HTTP framing | `1 Merged · 2 Open` |
-| **[intelowlproject/IntelOwl](https://github.com/intelowlproject/IntelOwl)** | Python / Django | [`#4227`](https://github.com/intelowlproject/IntelOwl/pull/4227) Fix `JobViewSet` N+1 queries · [`#4214`](https://github.com/intelowlproject/IntelOwl/pull/4214) Fix job aggregation 500 error | `2 Open` |
-| **[jenkinsci/jenkins](https://github.com/jenkinsci/jenkins)** | Java / CI-CD | [`#27911`](https://github.com/jenkinsci/jenkins/pull/27911) Replace misleading play icon in empty builds notice | `Merged` |
-| **[pvlib/pvlib-python](https://github.com/pvlib/pvlib-python)** | Python / SciPy | [`#2964`](https://github.com/pvlib/pvlib-python/pull/2964) Standardize units in `pvlib.temperature` docstrings | `Merged` |
-| **[aboutcode-org/vulnerablecode](https://github.com/aboutcode-org/vulnerablecode)** | Python / Security | [`#2537`](https://github.com/aboutcode-org/vulnerablecode/pull/2537) Combine Ruby unaffected version ranges | `Open` |
+| [pgmoneta/pgmoneta](https://github.com/pgmoneta/pgmoneta) | C / PostgreSQL | [`#1776`](https://github.com/pgmoneta/pgmoneta/pull/1776) `wal_summary.c` leak · [`#1787`](https://github.com/pgmoneta/pgmoneta/pull/1787) chunked HTTP framing · [`#1850`](https://github.com/pgmoneta/pgmoneta/pull/1850) Azure storage engine · [`#1868`](https://github.com/pgmoneta/pgmoneta/pull/1868) S3/Azure WAL shipping · [`#1951`](https://github.com/pgmoneta/pgmoneta/pull/1951) WAL receiver sync · [`#1953`](https://github.com/pgmoneta/pgmoneta/pull/1953) [`#1978`](https://github.com/pgmoneta/pgmoneta/pull/1978) [`#1980`](https://github.com/pgmoneta/pgmoneta/pull/1980) worker/error guards · [`#1903`](https://github.com/pgmoneta/pgmoneta/pull/1903) remote backup staging · [`#2076`](https://github.com/pgmoneta/pgmoneta/pull/2076) `pgmoneta-muse` E2E tests | 8 merged · 2 open |
+| [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Java / CI-CD | [`#27911`](https://github.com/jenkinsci/jenkins/pull/27911) Replace misleading play icon in empty builds notice | Merged |
+| [pvlib/pvlib-python](https://github.com/pvlib/pvlib-python) | Python / SciPy | [`#2964`](https://github.com/pvlib/pvlib-python/pull/2964) Standardize units in `pvlib.temperature` docstrings | Merged |
+| [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) | Python / OpenSSF | [`#1249`](https://github.com/darnitdevorg/darnit/pull/1249) Allow framework paths on another Windows drive or UNC share | Open |
+| [ossf/oss-crs](https://github.com/ossf/oss-crs) | Python / OpenSSF | [`#732`](https://github.com/ossf/oss-crs/pull/732) Flush pending `register-submit-dir` queue on SIGTERM and shutdown | Open |
 
-</details>
+## Projects
 
-<br>
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [RocPort Labs (`cuda-migrator`)](https://github.com/kunaalxoxo/cuda-migrator) | CUDA-to-ROCm/HIP migration engine using `tree-sitter` AST transforms and compile-checked LLM passes (AMD Slingshot 2026) | Python, `tree-sitter`, HIP |
+| [crs-streamguard](https://github.com/kunaalxoxo/oss-crs-streamguard) | Deterministic 6-stage patch-verification CRS for incremental C parsers ([ossf/oss-crs#727](https://github.com/ossf/oss-crs/issues/727)) | Python, C, ASan/LSan/UBSan |
+| [Ration Saathi](https://github.com/kunaalxoxo/ration-saathi) ([live](https://ration-saathi.vercel.app)) | Voice-first multilingual IVR for India's PDS with risk scoring and live tracking (BITS Apogee 2026) | FastAPI, React, Bhashini |
+| [FixStack](https://github.com/kunaalxoxo/fixstack-backend) ([live](https://fixstack-backend.vercel.app)) | Multi-agent CVE auditor that checks exploitability and opens semver-safe PRs | TypeScript, Node.js, OSV/NVD |
 
-<div align="center">
-  <img src="./assets/t_projects.svg" width="100%" alt="Shipped Projects" />
-</div>
+## Toolchain
 
-<table width="100%" cellspacing="0" cellpadding="6" border="0">
-  <tr>
-    <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/kunaalxoxo/cuda-migrator">
-        <img src="./assets/proj_rocport.svg" width="100%" alt="RocPort Labs (cuda-migrator)" />
-      </a>
-    </td>
-    <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/kunaalxoxo/ration-saathi">
-        <img src="./assets/proj_rationsaathi.svg" width="100%" alt="Ration Saathi" />
-      </a>
-    </td>
-    <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/kunaalxoxo/fixstack-backend">
-        <img src="./assets/proj_fixstack.svg" width="100%" alt="FixStack" />
-      </a>
-    </td>
-  </tr>
-</table>
+- **Languages:** Python, C, TypeScript, SQL, Java, Deluge
+- **Backend & Web:** FastAPI, Node.js, React, Supabase/PostgreSQL, HTML5/CSS3
+- **Systems & Data:** NumPy/pandas, `tree-sitter`, CUDA/ROCm HIP, Docker, Linux, Git, Zoho CRM/Books API
 
-<p align="center">
-  <sub>Live demos: <a href="https://ration-saathi.vercel.app">Ration Saathi</a> · <a href="https://fixstack-backend.vercel.app">FixStack</a></sub>
-</p>
+## Contact
 
-<br>
-
-<div align="center">
-  <img src="./assets/t_stack.svg" width="100%" alt="Toolchain" />
-  <br><br>
-  <img src="./assets/stack.svg" width="100%" alt="Daily Drivers, Building With, Systems and OSS" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=kunaalxoxo&background=111113&border=27272A&stroke=27272A&ring=FFB000&fire=4ADE80&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=FFB000&sideLabels=A1A1AA&dates=71717A&border_radius=10" width="56%" alt="GitHub Streak" />
-</div>
-
-<br>
-
-<div align="center">
-  <a href="https://github.com/kunaalxoxo"><img src="https://img.shields.io/badge/GitHub-kunaalxoxo-18181B?style=flat-square&logo=github&logoColor=FFB000" height="26" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/kunaal-lala"><img src="https://img.shields.io/badge/LinkedIn-kunaal--lala-18181B?style=flat-square&logo=linkedin&logoColor=4ADE80" height="26" alt="LinkedIn" /></a>
-  <a href="mailto:kunaal.lala@outlook.com"><img src="https://img.shields.io/badge/Email-kunaal.lala%40outlook.com-18181B?style=flat-square&logo=gmail&logoColor=FF5A36" height="26" alt="Email" /></a>
-</div>
+[GitHub](https://github.com/kunaalxoxo) · [LinkedIn](https://www.linkedin.com/in/kunaal-lala) · [kunaal.lala@outlook.com](mailto:kunaal.lala@outlook.com)
